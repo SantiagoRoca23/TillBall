@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest package="com.tuempresa.tiltball"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Opcional: vibración cuando choca o gana -->
+    <uses-permission android:name="android.permission.VIBRATE"/>
+
+    <!-- Acelerómetro no es estrictamente “required” para permitir instalar en emuladores -->
+    <uses-feature android:name="android.hardware.sensor.accelerometer" android:required="false"/>
+
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.TiltBallNative">
+        <activity
+            android:name=".MainActivity"
+            android:screenOrientation="portrait"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
